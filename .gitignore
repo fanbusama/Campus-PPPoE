@@ -1,0 +1,17 @@
+/dist/
+/work/
+/build/
+**/bin/
+**/obj/
+.vs/
+*.exe
+*.dll
+*.pdb
+*.zip
+*.log
+*.dat
+*.user
+.env
+.env.*
+Thumbs.db
+Desktop.ini
